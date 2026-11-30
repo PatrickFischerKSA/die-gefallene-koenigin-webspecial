@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ein winterliches multimediales Webspecial zu Frauenleben nach dem Krieg und heute, inspiriert von Anne Sterns Die weiße Nacht.">
+<title>Die gefallene Königin – Webspecial</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<a class="skip-link" href="#leitfrage">Zum Inhalt</a>
+<div id="snow" aria-hidden="true"></div>
+
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <div class="overline">Ein multimediales Webspecial zu Anne Sterns Roman</div>
+    <h1>Die<br>gefallene<br>Königin</h1>
+    <p class="subtitle">„Berlin war nicht länger der Mittelpunkt der Welt, wenn das überhaupt je der Fall gewesen war. Aus der einstigen Königin war eine zerlumpte Bettlerin geworden, die für ihre Sünden büßen musste.“<br><span style="font-size:.6em;font-style:normal;opacity:.8">– Anne Stern, <em>Die weiße Nacht</em>, S. 51</span></p>
+    <p>Frauenleben in der Nachkriegszeit und heute – zwischen den Erwartungen ihrer Zeit und dem Versuch, gehört zu werden.</p>
+    <p class="scroll">EINE LITERARISCHE SPURENSUCHE IN BERLIN · WEITERLESEN</p>
+  </div>
+</header>
+
+<nav aria-label="Seitennavigation">
+<ul>
+  <li><a href="#leitfrage">Leitfrage</a></li>
+  <li><a href="#nachkrieg">Nachkriegszeit</a></li>
+  <li><a href="#berlin">Berlin</a></li>
+  <li><a href="#roman">Frauenbilder</a></li>
+  <li><a href="#quiz">Quiz</a></li>
+  <li><a href="#platz">Eva Mamlok</a></li>
+  <li><a href="#dachluke">Dachluke</a></li>
+  <li><a href="#heute">Heute</a></li>
+  <li><a href="#quellen">Quellen</a></li>
+</ul>
+</nav>
+
+<main>
+<section id="leitfrage">
+  <div class="kicker">Auftakt · Die Leitfrage</div>
+  <h2>Wessen Stimme wird gehört?</h2>
+  <p class="question">In welchen Lebenssituationen befanden sich Frauen in der Nachkriegszeit und heute – und wie verschaffen sie sich Gehör?</p>
+  <p class="lead">Diese Website folgt Spuren von Frauen in Berlin: ihren Lebensbedingungen nach dem Krieg, den Bildern, die von ihrer Zukunft entworfen wurden, und den Wegen, auf denen sie damals und heute sichtbar werden.</p>
+
+  <figure class="photo-result" id="gatePhotoResult" style="display:block">
+    <img id="gatePhoto" src="./assets/brandenburger-tor-eigene-aufnahme.jpeg" alt="Eigene Aufnahme des Brandenburger Tors">
+    <figcaption class="photo-credit">Eigene Aufnahme: Brandenburger Tor. Foto: Julia Kälin.</figcaption>
+  </figure>
+</section>
+
+<section id="nachkrieg">
+  <div class="kicker">01 · Zeit und Alltag</div>
+  <h2>Frauenleben in der Nachkriegszeit</h2>
+  <p>Nach dem Krieg war der Alltag in Berlin von Zerstörung, Kälte und Mangel geprägt. Frauen organisierten das Leben für sich und ihre Familien und waren an vielen Orten auch am Wiederaufbau beteiligt. Das historische Foto zeigt einen konkreten Ausschnitt – nicht die ganze Vielfalt weiblicher Erfahrungen.</p>
+  <figure>
+    <img src="./assets/truemmerfrauen.jpg" alt="Berliner Frauen bei Aufräumungsarbeiten in der Jägerstraße im Juli 1946" loading="lazy">
+    <figcaption>
+      Berlin, Jägerstraße, Juli 1946. Bundesarchiv, Bild 183-H29659 / Cürlis, Peter.
+      <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.de" target="_blank" rel="noopener">CC BY-SA 3.0 DE</a>.
+      <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H29659,_Berlin,_J%C3%A4gerstra%C3%9Fe,_Tr%C3%BCmmerfrauen.jpg" target="_blank" rel="noopener">Datei- und Lizenzseite ↗</a>
+    </figcaption>
+  </figure>
+</section>
+
+<section id="berlin">
+  <div class="kicker">02 · Bildvergleich</div>
+  <h2>Berlin damals und heute</h2>
+  <p>Hier sehen Sie einen direkten Vergleich des Brandenburger Tors von damals und heute. Auch wenn die Sehenswürdigkeit in beiden Bildern noch glorreich dasteht, zeigen die Trümmer den Totalschaden, von dem die schwächeren Schichten der Gesellschaft am meisten betroffen waren: Kinder und Kranke wie in Anne Sterns <em>Die weiße Nacht</em>, aber auch Frauen.</p>
+  <div class="compare" id="compare" style="--split:50%">
+    <span class="compare-label left">Historische Aufnahme</span>
+    <span class="compare-label right">Aufnahme heute: Julia Kälin</span>
+    <img class="historic" src="./assets/brandenburger-tor.jpg" alt="Historische Aufnahme des Brandenburger Tors, Bundesarchiv Bild 183-M1015-335" loading="lazy">
+    <img class="personal" id="gateCompare" src="./assets/brandenburger-tor-eigene-aufnahme.jpeg" alt="Eigene Aufnahme des Brandenburger Tors" loading="lazy">
+    <input id="slider" type="range" min="5" max="95" value="50" aria-label="Bildvergleich verschieben">
+  </div>
+  <p class="credit">
+    Historische Aufnahme: Bundesarchiv, Bild 183-M1015-335 / Donath, Otto.
+    <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.de" target="_blank" rel="noopener">CC BY-SA 3.0 DE</a>.
+    <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-M1015-335,_Berlin,_Brandenburger_Tor.jpg" target="_blank" rel="noopener">Datei- und Lizenzseite ↗</a>.
+    Aufnahme heute: Julia Kälin.
+  </p>
+</section>
+
+<section class="dark" id="roman">
+<div class="inner">
+  <div class="kicker">03 · Frauen im Roman</div>
+  <h2>Zwei Vorstellungen – zwei Klangwelten</h2>
+  <p>In der Romanstelle auf den Seiten 174–177 treffen zwei Vorstellungen davon aufeinander, wie die Frau der Zukunft aussehen soll. Lou möchte eine tanzende Frau zeigen – als Bild für Freiheit, Musik und Freude nach den schweren Jahren. Die Herausgeberin vertritt eine andere Vorstellung: Die Frau soll arbeiten und am sozialistischen Aufbau mitwirken. Das Gespräch zeigt, wie um die Botschaft an die Leserinnen gerungen wird.</p>
+  <p class="small">Textbezug: Anne Stern, <em>Die weiße Nacht</em>, Piper Verlag, Ausgabe 2026, S. 174–177.</p>
+
+  <div class="text-result" id="novel174Result" style="display:block">
+    <p id="novel174Output">»Aber ich verstehe das einfach nicht. Was könnte die Leserinnen Ihrer Zeitschrift mehr ansprechen als diese tanzende Frau? Sehen Sie nicht, wie sie die Arme ausbreitet, wie sie das Leben willkommen heißt nach den schweren Jahren? Ist das nicht die Botschaft, die Sie Ihren Abonnentinnen vermitteln möchten?«
+
+»Botschaft?«, fragte Charlotte Hohmann mit gekräuselter Stirn. Sie setzte sich hinter ihren Schreibtisch mitten im Raum, auf dem große Bögen mit Entwurfsskizzen, Bildern und Redaktionstexten ausgebreitet waren, und schlug die Beine übereinander. »Wovon reden Sie denn nur?«
+
+»Dass wir wieder frei sind«, antwortete Lou und umklammerte ihre Fotos. Ihre Fingerknöchel waren weiß. Wen wollte sie zum Narren halten? Aber sie musste es weiter probieren. »Dass ein neues Kapitel für uns Frauen beginnt«, fing sie von vorn an. »Ein schöneres, leichteres Kapitel, voller Frieden und Musik und … Freude.«
+
+Ihre Stimme brach.
+
+Der Gesichtsausdruck der Herausgeberin wandelte sich von skeptisch zu mitleidig.
+
+»Liebes Kind«, sagte sie, obwohl sie höchstens zehn Jahre älter war als Lou, »in welcher Traumwelt leben Sie denn? Sie kennen doch die Ausrichtung unserer Zeitschrift.« Sie deutete auf die große sowjetische Fahne, die neben der Eingangstür der Redaktion hing. Ein fünfzackiger gelber Stern leuchtete auf blutrotem Grund. »Die kommunalen Frauenausschüsse in der sowjetischen Besatzungszone haben ihre ganz eigenen Vorstellungen von einer Botschaft an die Leserinnen, wie Sie sagen. Und die haben nicht sehr viel mit Tanz und Vergnügen zu tun.«
+
+Lou verstaute die Aufnahmen in ihrer Ledermappe und schlang sich den langen Wollschal enger um den Hals. Enttäuschung würgte sie. Gleich würde man sie hinauskomplimentieren, ohne dass sie etwas verkauft hatte. Ihre Ersparnisse gingen zur Neige, Weihnachten stand vor der Tür, und Bruno hing ganz von ihr ab. Was sollte sie nur machen? Sie wusste, dass sie sich nach einer geregelten Arbeit umsehen sollte, egal was. Aber sie wusste auch, dass es ihr schwerfallen würde, die Routinen, die damit einhergingen, einzuhalten.
+
+Sie war noch nicht so weit. Essen aber mussten Bruno und sie trotzdem.
+
+»Womit haben denn die Vorstellungen des Ausschusses sonst zu tun?«, fragte sie und sah zum Fenster. Draußen wütete mal wieder ein regelrechter Schneesturm. Dicht an dicht fielen die Flocken aus einem weißen Himmel auf die geschwärzten Ruinen des Schauspielhauses und des Französischen Doms. Die Kirche wirkte wie geköpft, ihre Kuppel fehlte seit einem Bombensturm auf den Bezirk Mitte. Das Pflaster des Gendarmenmarkts war von einer dichten Schneedecke überzogen, und der altehrwürdige Ort, der einst der schönste Platz Berlins gewesen war, dämmerte in einem dumpfen Schlaf vor sich hin, eingekapselt in Kälte und pulverisierte Erinnerungen.
+
+»Wir zeigen die Frau von morgen«, sagte die Redakteurin achselzuckend, und Lou riss den Blick vom Fenster los. »Viele von uns haben unter den Nazis für den Sozialismus gekämpft und oft genug furchtbar gelitten. Aber jetzt, durch die deutsch sowjetische Freundschaft, können wir unsere Träume endlich in die Welt hinaustragen.«
+
+»Und wovon träumt der Frauenausschuss der sowjetischen Besatzungszone ganz genau?«, fragte Lou. Sie konnte nicht verhindern, dass sich ein leiser Spott in ihre Stimme schlich.
+
+»Von einer Frau, die frei ist und arbeiten kann wie ein Mann«, gab Charlotte mit fester Stimme zurück. Sie griff nach einer der Zigaretten, die in einer kleinen Schale auf dem Tisch lagen, und bot nach kurzem Zögern auch Lou eine an. »Einer Frau, die den Sozialismus gemeinsam mit ihren Genossinnen in Deutschland aufbaut und dabei einen Monteuranzug trägt statt eines kapitalistischen Abendkleids.«
+
+Sie zündete sich die Zigarette an und reichte Lou das Feuerzeug. Beide Frauen nahmen ein paar tiefe Züge, und bläulicher Qualm stieg von der Glut auf. Ringsum klingelten die Telefone, jemand eilte hin, riss den Hörer hoch und bellte etwas auf Deutsch, auf Englisch oder Russisch in die Sprechmuschel, ehe er den Hörer wieder auf die Gabel fallen ließ. Wieder ging Lous Blick zum Fensterkreuz. Der verschneite Platz draußen wirkte wie kristallisiert. Ein in einstiger Schönheit erstarrtes Denkmal. Hier drinnen jagte und überholte sich die neue Zeit fortwährend selbst.
+
+»Ich könnte bestimmt so etwas fotografieren, was Sie suchen«, murmelte sie zwischen zwei Zügen. Ihr war schwindlig, doch sie genoss jeden Zug. »Ich kann in eine Fabrik gehen und nach der Erlaubnis fragen, die Arbeiterinnen an den Maschinen abzulichten. Wäre das eher etwas für Ihr Magazin?«
+
+»Vielleicht passt es für unsere neue Reportage Die werktätige Frau in der Gesellschaft«</p>
+    <p class="citation">Anne Stern, <em>Die weiße Nacht</em>, Piper Verlag, Ausgabe 2026, S. 174–177.</p>
+  </div>
+
+  <p>Die beiden Klangbeispiele greifen die Vorstellungen aus dem Roman auf. Sie sind gestalterische Impulse und keine historischen Tonaufnahmen. Die Zuordnung hilft beim Vergleich, behauptet aber nicht, dass es damals nur diese zwei Möglichkeiten gab, Frau zu sein.</p>
+
+  <div class="grid">
+    <article class="card">
+      <div class="kicker">Lou · Tanz, Musik und Freude</div>
+      <h3>Die tanzende Frau</h3>
+      <p>Lou möchte eine Frau zeigen, die die Arme ausbreitet und das Leben willkommen heißt. Jazz steht hier als Klangimpuls für Bewegung, Musik und die Hoffnung auf ein leichteres Leben.</p>
+      <audio controls preload="metadata" src="./assets/glenn-miller-anchors-aweigh.mp3" style="width:100%"></audio>
+      <p class="small">Glenn Miller and His Orchestra, „Anchors Aweigh“, Aufnahme aus den 1940er-Jahren, <a href="https://commons.wikimedia.org/wiki/File:%22Anchors_Aweigh%22,_performed_by_Glenn_Miller.mp3" target="_blank" rel="noopener">Wikimedia Commons ↗</a>. Gemeinfrei.</p>
+    </article>
+    <article class="card">
+      <div class="kicker">Die Herausgeberin · Arbeit und Aufbau</div>
+      <h3>Die arbeitende Frau</h3>
+      <p>Die Herausgeberin beschreibt eine Frau, die arbeitet und gemeinsam mit anderen am Aufbau des Sozialismus mitwirkt. Fabrik- und Maschinengeräusche dienen als Klangimpuls zu diesem Bild.</p>
+      <audio controls preload="metadata" src="./assets/fabrikklang-industrial-texture.mp3" style="width:100%"></audio>
+      <p class="small">dersinnsspace, „Industrial texture“, <a href="https://freesound.org/people/dersinnsspace/sounds/468067/" target="_blank" rel="noopener">Freesound ↗</a>. Lizenz: CC0.</p>
+    </article>
+  </div>
+</div>
+</section>
+
+<section id="quiz">
+  <div class="kicker">04 · Interaktiver Lesemoment</div>
+  <h2>Warum die gefalteten Hände?</h2>
+  <p>Im Roman entdeckt König eine sorgfältig arrangierte Tote. Ihre Arme liegen über der Brust, die Hände sind gefaltet. Wähle eine mögliche Deutung.</p>
+
+  <div class="quiz-grid">
+    <button class="quiz-option" aria-pressed="false" data-feedback="Die gefalteten Hände können an eine religiöse Geste erinnern. In der beschriebenen Szene wird diese Deutung nicht ausdrücklich genannt.">
+      <span class="quiz-num">01</span><strong>Eine religiöse Geste</strong>
+    </button>
+    <button class="quiz-option" aria-pressed="false" data-feedback="König vermutet, die Tote sei absichtlich so drapiert worden, damit sie auf diese Weise gefunden wird.">
+      <span class="quiz-num">02</span><strong>Eine Botschaft an die Ermittler</strong>
+    </button>
+    <button class="quiz-option" aria-pressed="false" data-feedback="Die Inszenierung kann dazu anregen, nach einem Zusammenhang mit der Vergangenheit zu suchen.">
+      <span class="quiz-num">03</span><strong>Ein Verweis in die Vergangenheit</strong>
+    </button>
+  </div>
+  <div class="feedback" id="quizFeedback" aria-live="polite"></div>
+  <p class="small">Keine Punktzahl, keine Auflösung.</p>
+
+  <p class="small">Textbezug: Anne Stern, <em>Die weiße Nacht</em>, Piper Verlag, Ausgabe 2026, S. 56–57.</p>
+  <div class="text-result" id="novel56Result" style="display:block">
+    <p id="novel56Output">Ein weiblicher Körper, sagten Königs Lippen stumm, voll bekleidet. Der Kopf mit dem dunklen, langen Haar zur Seite gedreht, Blickrichtung nach links, die Augen geschlossen, die Arme sorgfältig über die Brust gelegt und die Hände gefaltet, als schliefe sie. Die fahle Gesichtsfarbe und die blutleeren, bläulich verfärbten Lippen zeigten allerdings deutlich, dass sie tot war. Ihr Körper war von einer dünnen Schicht Schnee halb bedeckt, der noch immer sacht fiel und auf ihrem Gesicht glitzerte. König bückte sich tiefer und pustete ihn behutsam fort. Sein Auge hatte leider nicht wieder die Sehkraft von früher erreicht. Die Welt war flach geworden, zweidimensional, seit er nach dem Schlag des Aufsehers im Zuchthaus auf der linken Seite erblindet war. Und das irritierende Dunkel auf dieser Seite seines Gesichtsfelds beherrschte nun alles wie ein Schatten, der nie von ihm wich. Doch er sah mehr als genug, um sich ein Bild zu machen. Der Täter schien die Leiche in die Ruine gebracht und sorgfältig drapiert, ja aufgebahrt zu haben. König ging davon aus, dass die Frau schon einige Stunden, vielleicht sogar Tage tot war. Man sah keine Spuren eines Kampfes oder sonstiger Gewalt. Warum der Aufwand? Wieso sollte sie so gefunden werden? Das war ohne Zweifel das Ziel gewesen, sonst hätte man diese Unerfreulichkeit auf Nimmerwiedersehen im Wannsee oder im Müggelsee verschwinden lassen können. Seinetwegen auch im Landwehrkanal, der den Mördern von Berlin doch schon immer für solche Zwecke gedient hatte. Im Schnee waren keine Fußspuren zu sehen. Die Leiche wirkte unberührt, beinahe so, als wäre sie direkt vom Himmel gefallen. Es sah aus, als ob da jemand einen gut durchdachten Plan hatte. Jemand, der sein Handwerk verstand. König erschrak. War das Bewunderung für die Präzision der Durchführung, die in ihm aufstieg?</p>
+    <p class="citation">Anne Stern, <em>Die weiße Nacht</em>, Piper Verlag, Ausgabe 2026, S. 56–57.</p>
+  </div>
+</section>
+
+<section id="platz">
+  <div class="kicker">05 · Schauplatz und Erinnerung</div>
+  <h2>Der Blücherplatz – heute Eva-Mamlok-Platz</h2>
+  <p>Der im Roman genannte Platz heißt heute Eva-Mamlok-Platz. Der frühere Blücherplatz wurde 2026 nach Eva Mamlok benannt, einer jüdischen Kreuzbergerin und Widerstandskämpferin gegen den Nationalsozialismus. Mit der Umbenennung würdigt der Bezirk ihren antifaschistischen Widerstand und macht Frauen der Geschichte im öffentlichen Raum sichtbarer.<a href="https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2026/pressemitteilung.1717762.php" target="_blank" rel="noopener">Quelle: Bezirksamt Friedrichshain-Kreuzberg ↗</a></p>
+  <p>Das ist auch ein Beispiel dafür, wie Menschen sich dafür einsetzen, dass Frauen und ihre Geschichten öffentlich wahrgenommen werden und Gehör finden.</p>
+  <figure>
+    <img src="./assets/eva-mamlok-platz.jpg" alt="Straßenschild Eva-Mamlok-Platz in Berlin-Kreuzberg" loading="lazy">
+    <figcaption>
+      Foto: OTFW, Berlin, 17. Oktober 2026.
+      <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>.
+      <a href="https://commons.wikimedia.org/wiki/File:Schild_Eva-Mamlok-Platz_(Kreuz)_Eva_Mamlok.jpg" target="_blank" rel="noopener">Datei- und Lizenzseite ↗</a>.
+    </figcaption>
+  </figure>
+  <p class="small">Weitere biografische Information: <a href="https://www.stolpersteine-berlin.de/de/lindenstrasse-neuenburger-strasse/1/eva-mamlok" target="_blank" rel="noopener">Stolpersteine Berlin: Eva Mamlok ↗</a>.</p>
+</section>
+
+<section id="dachluke">
+  <div class="kicker">06 · Eigene Bilddeutung</div>
+  <h2>Die Dachluke: Leerstelle und Deutung</h2>
+  <p>Das Jüdische Museum Berlin beschreibt mit den Leerräumen im Libeskind-Bau eine Architektur, die deutsch-jüdische Geschichte erzählt. Unsere Aufnahme der Dachluke nehmen wir als Ausgangspunkt für eine zusätzliche eigene Lesart: Wir sehen darin auch ein Bild für das stille und oft unterdrückte Leiden von Frauen.</p>
+  <p>Während des Krieges und in der Nachkriegszeit wurde über viele Lebensbereiche von Frauen entschieden, ohne dass sie selbst ausreichend mitbestimmen konnten. Ihre Möglichkeiten, sich zu wehren oder gehört zu werden, waren häufig stark eingeschränkt. In unserer Deutung steht die Dachluke deshalb für Erfahrungen, die wenig Raum bekamen und oft unsichtbar blieben.</p>
+  <p class="small">Diese Verbindung ist unsere Interpretation und keine Aussage des Jüdischen Museums. Sie setzt die Unterdrückung von Frauen nicht mit der Verfolgung und Ermordung der Jüdinnen und Juden gleich.</p>
+
+  <figure>
+    <img src="./assets/holocaust-turm.webp" alt="Innenansicht des Holocaust-Turms im Jüdischen Museum Berlin; Tageslicht fällt durch einen schmalen Schlitz ein" loading="lazy">
+    <figcaption>
+      Innenansicht des Holocaust-Turms: Nur durch einen schmalen Schlitz dringt Tageslicht in den unbeheizten Betonschacht.
+      Jüdisches Museum Berlin, Foto: Jens Ziehe.
+      <a href="https://www.jmberlin.de/libeskind-bau" target="_blank" rel="noopener">Bild- und Architekturquelle ↗</a>.
+    </figcaption>
+  </figure>
+  <p class="small">Zum Museumsbau und den Leerräumen: <a href="https://www.jmberlin.de/libeskind-bau" target="_blank" rel="noopener">Jüdisches Museum Berlin, „Der Libeskind-Bau“ ↗</a>.</p>
+</section>
+
+<section class="dark" id="heute">
+<div class="inner">
+  <div class="kicker">07 · Gegenwart</div>
+  <h2>Frauen heute: Sich Gehör verschaffen</h2>
+  <p>Der Blick auf heutiges Engagement steht als eigener Abschnitt neben den historischen Erinnerungsbildern. Ein rbb-Beitrag über eine Demonstration gegen Gewalt an Frauen und FLINTA* zeigt eine Form öffentlichen Protests. Die unterschiedlichen historischen Situationen werden nicht gleichgesetzt.</p>
+  <p>Mit einem fortschrittlicheren Frauenbild sind auch die Möglichkeiten gewachsen, sich selbst zu wehren: Frauen können heute öffentlich protestieren, Gewalt benennen und Schutz und Unterstützung einfordern.</p>
+  <div class="video-card">
+    <h3>Demonstration gegen Gewalt an Frauen und FLINTA*</h3>
+    <p>Bericht von rbb24 über eine Demonstration in Berlin.</p>
+    <video controls playsinline preload="metadata" src="https://rbb-progressive.ard-mcdn.de/content/a8/5b/a85b49bf-e16a-47f9-bc44-1ef12131f397/a85b49bf-e16a-47f9-bc44-1ef12131f397_9zu16-sm1280.mp4" style="display:block;width:100%;max-width:360px;aspect-ratio:9/16;background:#000;margin:1rem 0"></video>
+    <a href="https://www.rbb24.de/panorama/av/av24/video-berlin-mitte-gegen-gewalt-frauen-keine-mehr.html" target="_blank" rel="noopener">Beitrag auf rbb24.de ↗</a>
+    <p class="small">Quelle: rbb24, Video vom 25. November 2026. Im Beitrag wird über Forderungen nach mehr Schutz- und Beratungsangeboten berichtet.</p>
+  </div>
+</div>
+</section>
+
+<section id="schluss">
+  <div class="kicker">Zum Schluss</div>
+  <h2>Was heißt es, gehört zu werden?</h2>
+  <p class="lead">Die Leitfrage verbindet Frauenleben in der Nachkriegszeit mit Erinnerung und Engagement heute, ohne unterschiedliche Erfahrungen gleichzusetzen. Wer kann sprechen, wer wird gehört – und wer erzählt die Geschichte?</p>
+</section>
+
+<section id="quellen">
+  <div class="kicker">Nachweise</div>
+  <h2>Quellen und Credits</h2>
+  <ul class="sources">
+    <li>Anne Stern, <em>Die weiße Nacht</em>, Piper Verlag, Ausgabe 2026. Textverweise: S. 56–57 und S. 174–177.</li>
+    <li>Frauen bei Aufräumungsarbeiten, Berlin-Jägerstraße, Juli 1946: Bundesarchiv, Bild 183-H29659 / Cürlis, Peter. <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H29659,_Berlin,_J%C3%A4gerstra%C3%9Fe,_Tr%C3%BCmmerfrauen.jpg">Datei und Lizenz ↗</a>. Lizenz: <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.de">CC BY-SA 3.0 DE</a>.</li>
+    <li>Brandenburger Tor, historische Aufnahme: Bundesarchiv, Bild 183-M1015-335 / Donath, Otto. <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-M1015-335,_Berlin,_Brandenburger_Tor.jpg">Datei und Lizenz ↗</a>. Lizenz laut Dateiseite: <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.de">CC BY-SA 3.0 DE</a>.</li>
+    <li>Schild Eva-Mamlok-Platz: Foto OTFW, Berlin, 17. Oktober 2026. <a href="https://commons.wikimedia.org/wiki/File:Schild_Eva-Mamlok-Platz_(Kreuz)_Eva_Mamlok.jpg">Datei und Lizenz ↗</a>. Lizenz: <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</li>
+    <li>Umbenennung des Blücherplatzes in Eva-Mamlok-Platz und biografischer Kontext: <a href="https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2026/pressemitteilung.1717762.php">Bezirksamt Friedrichshain-Kreuzberg, Pressemitteilung vom 24. September 2026 ↗</a>.</li>
+    <li>Eva Mamlok: <a href="https://www.stolpersteine-berlin.de/de/lindenstrasse-neuenburger-strasse/1/eva-mamlok">Stolpersteine Berlin ↗</a>.</li>
+    <li>Jüdisches Museum Berlin, Informationen zum Libeskind-Bau, zu den Leerräumen und zum Holocaust-Turm; Innenansicht des Holocaust-Turms, Foto Jens Ziehe: <a href="https://www.jmberlin.de/libeskind-bau">Jüdisches Museum Berlin ↗</a>. Nutzungsrechte des Fotos vor einer Veröffentlichung prüfen.</li>
+    <li>Jazz: Glenn Miller and His Orchestra, „Anchors Aweigh“, Aufnahme vor Dezember 1944, <a href="https://commons.wikimedia.org/wiki/File:%22Anchors_Aweigh%22,_performed_by_Glenn_Miller.mp3">Wikimedia Commons ↗</a>. Lizenz: gemeinfrei (Public Domain).</li>
+    <li>Fabrikklang: dersinnsspace, „Industrial texture“, <a href="https://freesound.org/people/dersinnsspace/sounds/468067/">Freesound-Datei ↗</a>. Lizenz: CC0.</li>
+    <li>Gegenwartsbezug: rbb24, „Berlin: Hunderte demonstrieren gegen Gewalt gegen Frauen und FLINTA“, 25. November 2026. <a href="https://www.rbb24.de/panorama/av/av24/video-berlin-mitte-gegen-gewalt-frauen-keine-mehr.html">Beitrag und Video ↗</a>.</li>
+    <li>Eigene Aufnahme: Brandenburger Tor. Foto: Julia Kälin.</li>
+  </ul>
+  <p>Diese Website wurde erstellt von Emmy Johansson und Julia Kälin mithilfe von Fobizz AI und Lovable AI.</p>
+</section>
+</main>
+
+<footer>
+<div class="inner">
+  <p><strong>Die gefallene Königin</strong> · Ein multimediales Webspecial</p>
+  <p>Vom Berlin der Nachkriegszeit über Romanstellen und Klangbilder bis zum heutigen Erinnern und Engagement.</p>
+  <p><a href="https://github.com/PatrickFischerKSA/die-gefallene-koenigin-webspecial">Quellcode auf GitHub</a> · <a href="#top">Zurück zum Anfang</a></p>
+</div>
+</footer>
+
+<script src="./app.js" defer></script>
+</body>
+</html>
