@@ -2,9 +2,9 @@
 
 Aktuelle Fassung des multimedialen Webspecials zu Anne Sterns *Die weiße Nacht*, übernommen am 30. November 2026 von https://diegefallenekoenigin.lovable.app/webspecial.html.
 
-Website: https://die-gefallene-koenigin-webspecial.patrickoliverfischer.chatgpt.site
+Vorgesehene GitHub-Pages-Adresse: https://patrickfischerksa.github.io/die-gefallene-koenigin-webspecial/
 
-GitHub: https://github.com/PatrickFischerKSA/die-gefallene-koenigin-webspecial (privates Repository).
+GitHub: https://github.com/PatrickFischerKSA/die-gefallene-koenigin-webspecial
 
 ## Bearbeiten
 
@@ -28,9 +28,9 @@ Vorschau: http://127.0.0.1:4317
 
 ## GitHub und Veröffentlichung
 
-Das Repository versioniert den gesamten Quellcode und die übernommenen Medien. GitHub Actions prüft bei Pushes und Pull Requests die JavaScript-Syntax, lokale Mediendateien, Sprungziele, IDs und Bildbeschreibungen und stellt das vollständige Webspecial als Download-Artefakt bereit.
+Das Repository versioniert den gesamten Quellcode und die übernommenen Medien. GitHub Actions prüft bei Pushes und Pull Requests die JavaScript-Syntax, lokale Mediendateien, Sprungziele, IDs und Bildbeschreibungen. Nach Aktivierung von GitHub Pages mit der Quelle „GitHub Actions“ veröffentlicht jeder Push auf `main` automatisch den Inhalt von `dist/`.
 
-Die veröffentlichte Website wird über Sites gehostet. GitHub-Pushes veröffentlichen nicht automatisch auf Sites. Für Änderungen die GitHub-Fassung bearbeiten und anschliessend in Codex die Aktualisierung dieses Sites-Projekts beauftragen. `.openai/hosting.json` enthält dessen feste Zuordnung; Git-Remote `origin` zeigt auf GitHub, `sites` auf das Hosting-Quellrepository. Lovable und diese Fassung synchronisieren sich nicht automatisch.
+Hosting erfolgt direkt über GitHub Pages und benötigt keine ChatGPT-Anmeldung. Lovable und diese Fassung synchronisieren sich nicht automatisch. Bei einem Tarif ohne Pages für private Repositories muss das Repository vor der Aktivierung öffentlich sein.
 
 ## Urheberschaft und Medien
 
